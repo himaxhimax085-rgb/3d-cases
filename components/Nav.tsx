@@ -207,6 +207,7 @@ export function Nav({ visible = true }: NavProps) {
           href="https://tiktok.com/@drink.som"
           target="_blank"
           rel="noopener noreferrer"
+          onClick={(e) => e.preventDefault()}
           onMouseEnter={() => triggerAnim("tiktok")}
           onFocus={() => triggerAnim("tiktok")}
           className={`${socialLinkClass} justify-self-start ${linkTextColor}`}
@@ -239,6 +240,7 @@ export function Nav({ visible = true }: NavProps) {
           href="https://instagram.com/drink.som"
           target="_blank"
           rel="noopener noreferrer"
+          onClick={(e) => e.preventDefault()}
           onMouseEnter={() => triggerAnim("instagram")}
           onFocus={() => triggerAnim("instagram")}
           className={`${socialLinkClass} justify-self-end ${linkTextColor}`}

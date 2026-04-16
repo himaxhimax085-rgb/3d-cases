@@ -110,6 +110,7 @@ export function Footer() {
               </p>
               <a
                 href="mailto:hello@drinksom.eu"
+                onClick={(e) => e.preventDefault()}
                 className="text-white text-sm hover:underline block mb-3"
               >
                 hello@drinksom.eu
@@ -123,6 +124,7 @@ export function Footer() {
                     href="https://tiktok.com/@drink.som"
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={(e) => e.preventDefault()}
                     className="text-white text-sm hover:underline"
                   >
                     @drink.som
@@ -136,6 +138,7 @@ export function Footer() {
                     href="https://instagram.com/drink.som"
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={(e) => e.preventDefault()}
                     className="text-white text-sm hover:underline"
                   >
                     @drink.som
@@ -277,6 +280,7 @@ export function Footer() {
                 </p>
                 <a
                   href="mailto:hello@drinksom.eu"
+                  onClick={(e) => e.preventDefault()}
                   className="text-white text-xs hover:underline block mb-2"
                 >
                   hello@drinksom.eu
@@ -290,6 +294,7 @@ export function Footer() {
                       href="https://tiktok.com/@drink.som"
                       target="_blank"
                       rel="noopener noreferrer"
+                      onClick={(e) => e.preventDefault()}
                       className="text-white text-xs hover:underline"
                     >
                       @drink.som
@@ -303,6 +308,7 @@ export function Footer() {
                       href="https://instagram.com/drink.som"
                       target="_blank"
                       rel="noopener noreferrer"
+                      onClick={(e) => e.preventDefault()}
                       className="text-white text-xs hover:underline"
                     >
                       @drink.som
