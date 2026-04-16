@@ -6,9 +6,6 @@ export const metadata: Metadata = {
   title: "himax-3d-cases",
   description:
     "Functional daily elixir for peak mental focus and physical stamina. Crafted from natural origins to deliver high-level cognitive performance.",
-  icons: {
-    icon: "https://www.drinksom.eu/favicon.ico",
-  },
 };
 
 export default function RootLayout({
