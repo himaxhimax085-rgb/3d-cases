@@ -3,7 +3,7 @@ import "./globals.css";
 import { SmoothScroll } from "@/components/SmoothScroll";
 
 export const metadata: Metadata = {
-  title: "SŌM | Modern Elixir From Ancient Core",
+  title: "himax-3d-cases",
   description:
     "Functional daily elixir for peak mental focus and physical stamina. Crafted from natural origins to deliver high-level cognitive performance.",
   icons: {
