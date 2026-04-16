@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+/* ===== Font Faces ===== */
+@font-face {
+  font-family: 'Druk';
+  src: url('/fonts/Druk-Heavy.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Wide';
+  src: url('/fonts/DrukWide-Heavy.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ABC Diatype';
+  src: url('/fonts/ABCDiatype-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ABC Diatype';
+  src: url('/fonts/ABCDiatype-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ABC Diatype Mono';
+  src: url('/fonts/ABCDiatypeMono-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NB Architek Pro';
+  src: url('/fonts/NBArchitekPro-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+
+/* ===== Tailwind Theme ===== */
+@theme {
+  --color-som-orange-accent: #ff3a1f;
+  --color-som-black: #0e0f11;
+  --color-som-orange-light: #ffe6dc;
+  --color-som-white: #fff;
+
+  --font-druk: 'Druk', system-ui, sans-serif;
+  --font-druk-wide: 'Druk Wide', system-ui, sans-serif;
+  --font-diatype: 'ABC Diatype', system-ui, sans-serif;
+  --font-diatype-mono: 'ABC Diatype Mono', ui-monospace, monospace;
+  --font-architek: 'NB Architek Pro', system-ui, sans-serif;
+}
+
+/* ===== Unprefixed CSS variables (original site uses --som-* without --color- prefix) ===== */
+:root {
+  --som-orange-accent: #ff3a1f;
+  --som-black: #0e0f11;
+  --som-orange-light: #ffe6dc;
+}
+
+/* ===== Base ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  background: transparent;
+  color: #0e0f11;
+  font-family: 'ABC Diatype', system-ui, sans-serif;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: inherit;
+}
+
+input {
+  font: inherit;
+  background: none;
+  border: none;
+  outline: none;
+  color: inherit;
+}
+
+::selection {
+  background: #ff3a1f;
+  color: #fff;
+}
+
+/* ===== Keyframes ===== */
+@keyframes navUnderlineSweep {
+  0% { opacity: 1; transform: translateX(0); }
+  44% { opacity: 1; transform: translateX(104%); }
+  50% { opacity: 0; transform: translateX(104%); }
+  51% { opacity: 0; transform: translateX(-104%); }
+  57% { opacity: 1; transform: translateX(-104%); }
+  100% { opacity: 1; transform: translateX(0); }
+}
